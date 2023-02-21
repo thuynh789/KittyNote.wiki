@@ -14,6 +14,7 @@
 
 ### Scratchpads
 * As an logged in user, I want to be able to create, read, update, and delete content on a scratchpad. 
+   * This is where I can make quick markups/work that doesn't warrant creating a new note and putting it into a notebook.
 
 ### Bonus features
 * Rich-text editor
