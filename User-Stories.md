@@ -1,4 +1,4 @@
-###Signup/login
+### Signup/login
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form where I enter a username, email, and password.
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form using my email and password.
 * If I want to test the site without becoming a user, I can sign in as a demo user.
