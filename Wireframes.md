@@ -4,4 +4,4 @@ Notes
 
 Notebooks
 
-![image](https://user-images.githubusercontent.com/113630766/220411701-84802157-0f02-47b7-96cd-770f959d76fe.png)
+![Screenshot 2023-02-21 at 9 04 49 AM](https://user-images.githubusercontent.com/113630766/220412043-20af6099-06b1-4716-a555-98c3291a810f.png)
