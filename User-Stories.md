@@ -13,4 +13,5 @@
 ### Bonus features
 * Rich-text editor
 * Search
+* Drawing feature for scratchpad
 
