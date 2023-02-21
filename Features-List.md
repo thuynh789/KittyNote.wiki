@@ -16,6 +16,7 @@
 * Logged in users can create, read, update, and delete notebooks. 
 * Deleting a notebook will delete associated notes within the notebook.
 
+
 ## 3. Tasks
 
 * Logged in users can create, read, update, and delete tasks. 
@@ -28,6 +29,7 @@
 
 * Rich-text editor for note creation
 * Search bar
+* Drawing feature for scratchpad
 
 
 
