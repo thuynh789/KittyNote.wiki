@@ -23,7 +23,7 @@
 
 ## 4. Scratchpad
 
-* Logged in users can create, read, update, and delete scratchpads. 
+* Logged in users can read, update, and delete scratchpad content. 
 
 ## Bonus features
 
