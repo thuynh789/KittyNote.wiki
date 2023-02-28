@@ -13,7 +13,7 @@
 * As an logged in user, I want to be able to create, read, update, and delete tasks. I will also be able to view my tasks.
 
 ### Scratchpads
-* As an logged in user, I want to be able to create, read, update, and delete content on a scratchpad. 
+* As an logged in user, I want to be able to read, update, and delete content on a scratchpad. 
    * This is where I can make quick markups/work that doesn't warrant creating a new note and putting it into a notebook.
 
 ### Bonus features
